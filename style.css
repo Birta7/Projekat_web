@@ -1,0 +1,168 @@
+body {
+  background: linear-gradient(135deg, #1a472a 0%, #2a5f3f 50%, #1a472a 100%);
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.app-box {
+  background: rgba(255, 255, 255, 0.98);
+  border-radius: 24px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}
+
+.main-title {
+  font-weight: 800;
+  color: #1a472a;
+}
+
+.player-card {
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+  height: 100%;
+  overflow: hidden;
+  background: #fff;
+}
+
+.player-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.card-top-line {
+  height: 6px;
+  width: 100%;
+}
+
+/* Boje po pozicijama */
+.line-golman {
+  background: #FF6B6B;
+}
+
+.line-odbrambeni {
+  background: #4ECDC4;
+}
+
+.line-vezista {
+  background: #FFE66D;
+}
+
+.line-napadac {
+  background: #95E1D3;
+}
+
+.pozicija-golman .card-top-line {
+  background: #FF6B6B;
+}
+
+.pozicija-odbrambeni .card-top-line {
+  background: #4ECDC4;
+}
+
+.pozicija-vezista .card-top-line {
+  background: #FFE66D;
+}
+
+.pozicija-napadac .card-top-line {
+  background: #95E1D3;
+}
+
+.slika-igraca {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.info-line {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.card-title {
+  font-weight: 700;
+  color: #1a472a;
+  margin-bottom: 1.2rem;
+  font-size: 1.3rem;
+}
+
+.empty-box {
+  border: 2px dashed #cfd8e3;
+  border-radius: 20px;
+  background: #f8f9fa;
+}
+
+.btn-primary {
+  background-color: #1a472a;
+  border-color: #1a472a;
+}
+
+.btn-primary:hover {
+  background-color: #2a5f3f;
+  border-color: #2a5f3f;
+}
+
+.btn-outline-danger:hover {
+  background-color: #ff6b6b;
+  border-color: #ff6b6b;
+}
+
+.badge {
+  font-size: 0.85rem;
+  padding: 0.4rem 0.7rem;
+}
+
+.bg-success {
+  background-color: #2ecc71 !important;
+}
+
+.bg-info {
+  background-color: #3498db !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #1a472a;
+  box-shadow: 0 0 0 0.2rem rgba(26, 71, 42, 0.25);
+}
+
+.badge.text-bg-primary {
+  background-color: #1a472a !important;
+}
+
+h3 {
+  color: #1a472a;
+  font-weight: 700;
+}
+
+label {
+  color: #333;
+  font-weight: 600;
+}
+
+/* Modal */
+.modal-header {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #1a472a;
+}
+
+.modal-title {
+  color: #1a472a;
+  font-weight: 700;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .slika-igraca {
+    height: 180px;
+  }
+
+  .card-title {
+    font-size: 1.1rem;
+  }
+
+  .info-line {
+    font-size: 0.9rem;
+  }
+}
